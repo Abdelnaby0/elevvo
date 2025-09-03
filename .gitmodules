@@ -1,0 +1,6 @@
+[submodule "TaskFlow"]
+	path = TaskFlow
+	url = https://github.com/Abdelnaby0/TaskFlow.git
+[submodule "Blog"]
+	path = Blog
+	url = https://github.com/Abdelnaby0/Blog.git
